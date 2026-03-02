@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Skin — Clinically Clean. Naturally Radiant.</title>
+    <meta name="description"
+        content="Glow Skin is a premium international skincare brand blending organic plant-based ingredients with dermatologist-formulated science. Clinically tested luxury skincare for radiant, healthy skin.">
+    <meta name="keywords"
+        content="luxury skincare, organic skincare, dermatologist formulated, clinical skincare, premium beauty, Glow Skin">
+    <meta name="author" content="Glow Skin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-glow">Glow</span><span class="logo-skin">Skin</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#consultation">Consultation</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== CART SIDEBAR ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                    stroke-linecap="round">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <path d="M16 10a4 4 0 01-8 0" />
+                </svg>
+                <p>Your bag is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary cart-checkout">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-sparkles" id="heroSparkles"></div>
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-tagline reveal">Clinically Clean. Naturally Radiant.</p>
+                <h1 class="hero-title reveal">Reveal Skin That<br>Speaks <span class="text-gold">Luxury</span></h1>
+                <p class="hero-sub reveal">Dermatologist-Formulated • Organic Powered • Globally Trusted</p>
+                <div class="hero-ctas reveal">
+                    <a href="#collection" class="btn btn-primary">Shop Collection</a>
+                    <a href="#consultation" class="btn btn-outline">Book Skin Consultation</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <div class="hero-glow-ring"></div>
+                <!-- Animated product bottle replacing image -->
+                <div class="hero-animated-product">
+                    <div class="bottle-cap"></div>
+                    <div class="bottle-body">
+                        <div class="bottle-label">
+                            <span class="bottle-brand">GS</span>
+                            <span class="bottle-name">Élixir</span>
+                        </div>
+                        <div class="bottle-shimmer"></div>
+                    </div>
+                    <div class="bottle-base"></div>
+                    <div class="floating-orb orb-1"></div>
+                    <div class="floating-orb orb-2"></div>
+                    <div class="floating-orb orb-3"></div>
+                    <div class="floating-leaf leaf-1">🌿</div>
+                    <div class="floating-leaf leaf-2">✦</div>
+                    <div class="floating-leaf leaf-3">❋</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="about-img-wrapper">
+                        <div class="about-animated-visual">
+                            <div class="dna-helix">
+                                <div class="dna-strand strand-1"></div>
+                                <div class="dna-strand strand-2"></div>
+                                <div class="dna-strand strand-3"></div>
+                                <div class="dna-strand strand-4"></div>
+                                <div class="dna-strand strand-5"></div>
+                            </div>
+                            <div class="molecule-orbit">
+                                <div class="molecule mol-1"></div>
+                                <div class="molecule mol-2"></div>
+                                <div class="molecule mol-3"></div>
+                            </div>
+                            <div class="about-tagline-overlay">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1" stroke-linecap="round">
+                                    <path
+                                        d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                                    <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                    <line x1="9" y1="9" x2="9.01" y2="9" />
+                                    <line x1="15" y1="9" x2="15.01" y2="9" />
+                                </svg>
+                                <span>Science Meets Beauty</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <!-- Animated background decorations -->
+                    <div class="about-content-particles">
+                        <div class="about-particle ap-1"></div>
+                        <div class="about-particle ap-2"></div>
+                        <div class="about-particle ap-3"></div>
+                        <div class="about-particle ap-4"></div>
+                        <div class="about-particle ap-5"></div>
+                        <div class="about-particle ap-6"></div>
+                        <div class="about-particle ap-7"></div>
+                        <div class="about-particle ap-8"></div>
+                    </div>
+                    <div class="about-glow-accent"></div>
+                    <div class="about-float-line line-a"></div>
+                    <div class="about-float-line line-b"></div>
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title about-title-animated">The Science Behind<br>the <span
+                            class="text-gold">Glow</span>
+                        <span class="title-sparkle ts-1">✦</span>
+                        <span class="title-sparkle ts-2">✧</span>
+                        <span class="title-sparkle ts-3">✦</span>
+                    </h2>
+                    <p class="about-text">Born from the belief that luxury skincare should be both effective and
+                        ethical, Glow Skin combines cutting-edge dermatological science with the purest organic
+                        ingredients. Every formula is developed under the supervision of board-certified dermatologists
+                        and undergoes rigorous clinical testing to ensure visible results without compromise.</p>
+                    <p class="about-text">Our commitment to clean beauty means every product is crafted with clinically
+                        tested formulas, dermatologist supervision, organic active ingredients, and is safe for all skin
+                        types. We believe radiant skin shouldn't come at a cost to your health or the planet.</p>
+                    <div class="cert-badges">
+                        <div class="cert-badge">
+                            <div class="cert-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                            </div>
+                            <span>Dermatologist<br>Approved</span>
+                        </div>
+                        <div class="cert-badge">
+                            <div class="cert-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
+                                </svg>
+                            </div>
+                            <span>Paraben<br>Free</span>
+                        </div>
+                        <div class="cert-badge">
+                            <div class="cert-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg>
+                            </div>
+                            <span>Cruelty<br>Free</span>
+                        </div>
+                        <div class="cert-badge">
+                            <div class="cert-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path
+                                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <span>Clinically<br>Tested</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCT COLLECTION ========== -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">The Collection</span>
+                <h2 class="section-title">Luxury <span class="text-gold">Skincare</span> Essentials</h2>
+                <p class="section-subtitle">Curated formulas for your most radiant skin yet</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal" data-product="cleanser" data-price="48">
+                    <div class="product-img-wrap">
+                        <div class="product-anim product-anim-cleanser">
+                            <div class="prod-bottle">
+                                <div class="prod-pump"></div>
+                                <div class="prod-body prod-body-cleanser">
+                                    <span class="prod-label">GS</span>
+                                </div>
+                            </div>
+                            <div class="prod-bubble bubble-1"></div>
+                            <div class="prod-bubble bubble-2"></div>
+                            <div class="prod-bubble bubble-3"></div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-bag" data-name="Glow Radiance Cleanser"
+                                data-price="48">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Glow Radiance Cleanser</h3>
+                        <p class="product-desc">Gentle foaming cleanser with botanical extracts for a luminous,
+                            refreshed complexion</p>
+                        <p class="product-price">$48.00</p>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-product="serum" data-price="78">
+                    <div class="product-img-wrap">
+                        <div class="product-anim product-anim-serum">
+                            <div class="prod-dropper">
+                                <div class="prod-dropper-top"></div>
+                                <div class="prod-dropper-body prod-body-serum">
+                                    <span class="prod-label">GS</span>
+                                </div>
+                                <div class="prod-drop"></div>
+                            </div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-bag" data-name="Vitamin C Illuminating Serum"
+                                data-price="78">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Vitamin C Illuminating Serum</h3>
+                        <p class="product-desc">High-potency vitamin C serum that brightens, firms, and shields against
+                            environmental stress</p>
+                        <p class="product-price">$78.00</p>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-product="moisturizer" data-price="62">
+                    <div class="product-img-wrap">
+                        <div class="product-anim product-anim-moisturizer">
+                            <div class="prod-jar">
+                                <div class="prod-jar-lid"></div>
+                                <div class="prod-jar-body prod-body-moisturizer">
+                                    <span class="prod-label">GS</span>
+                                </div>
+                            </div>
+                            <div class="prod-sparkle sparkle-a">✦</div>
+                            <div class="prod-sparkle sparkle-b">✦</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-bag" data-name="Barrier Repair Moisturizer"
+                                data-price="62">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Barrier Repair Moisturizer</h3>
+                        <p class="product-desc">Rich ceramide-infused moisturizer that restores and strengthens your
+                            skin's natural barrier</p>
+                        <p class="product-price">$62.00</p>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-product="sunscreen" data-price="54">
+                    <div class="product-img-wrap">
+                        <div class="product-anim product-anim-sunscreen">
+                            <div class="prod-tube">
+                                <div class="prod-tube-cap"></div>
+                                <div class="prod-tube-body prod-body-sunscreen">
+                                    <span class="prod-label">GS</span>
+                                    <span class="prod-spf">SPF 50</span>
+                                </div>
+                            </div>
+                            <div class="prod-sun-ray ray-1"></div>
+                            <div class="prod-sun-ray ray-2"></div>
+                            <div class="prod-sun-ray ray-3"></div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-bag" data-name="SPF 50 Mineral Shield"
+                                data-price="54">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">SPF 50 Mineral Shield</h3>
+                        <p class="product-desc">Lightweight mineral sunscreen with a luminous finish — invisible
+                            protection, visible glow</p>
+                        <p class="product-price">$54.00</p>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-product="nightcream" data-price="88">
+                    <div class="product-img-wrap">
+                        <div class="product-anim product-anim-nightcream">
+                            <div class="prod-jar">
+                                <div class="prod-jar-lid prod-lid-night"></div>
+                                <div class="prod-jar-body prod-body-nightcream">
+                                    <span class="prod-label">GS</span>
+                                    <span class="prod-night-label">Night</span>
+                                </div>
+                            </div>
+                            <div class="prod-moon">☽</div>
+                            <div class="prod-star star-1">✦</div>
+                            <div class="prod-star star-2">✦</div>
+                            <div class="prod-star star-3">✦</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-bag" data-name="Overnight Renewal Cream"
+                                data-price="88">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Overnight Renewal Cream</h3>
+                        <p class="product-desc">Intensive night treatment with retinol and peptides for visibly renewed,
+                            youthful skin by morning</p>
+                        <p class="product-price">$88.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONSULTATION SECTION ========== -->
+    <section class="consultation" id="consultation">
+        <div class="container">
+            <div class="consult-grid">
+                <div class="consult-content reveal">
+                    <span class="section-label">Expert Care</span>
+                    <h2 class="section-title">Personalized Clinical<br>Skin <span class="text-gold">Consultation</span>
+                    </h2>
+                    <p class="consult-text">Get a tailored skincare plan designed by board-certified dermatologists. Our
+                        clinical skin assessment analyzes your unique skin profile to create a bespoke routine that
+                        delivers real results.</p>
+                    <div class="consult-features">
+                        <div class="consult-feature">
+                            <div class="consult-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <circle cx="11" cy="11" r="8" />
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Skin Analysis</h4>
+                                <p>Advanced diagnostic assessment of your skin type, concerns, and goals</p>
+                            </div>
+                        </div>
+                        <div class="consult-feature">
+                            <div class="consult-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                                    <polyline points="14 2 14 8 20 8" />
+                                    <line x1="16" y1="13" x2="8" y2="13" />
+                                    <line x1="16" y1="17" x2="8" y2="17" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Custom Skincare Plan</h4>
+                                <p>Personalized routine curated from our clinical-grade collection</p>
+                            </div>
+                        </div>
+                        <div class="consult-feature">
+                            <div class="consult-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                                    <circle cx="8.5" cy="7" r="4" />
+                                    <polyline points="17 11 19 13 23 9" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Doctor-Reviewed Routines</h4>
+                                <p>Every recommendation approved by our dermatology board</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary consult-cta">Start Your Skin Assessment</a>
+                </div>
+                <div class="consult-visual reveal">
+                    <div class="consult-card-stack">
+                        <div class="consult-card consult-card-1">
+                            <div class="consult-card-inner">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                                </svg>
+                                <h4>Skin Health Score</h4>
+                                <div class="score-bar">
+                                    <div class="score-fill" style="width:87%"></div>
+                                </div>
+                                <span class="score-num">87/100</span>
+                            </div>
+                        </div>
+                        <div class="consult-card consult-card-2">
+                            <div class="consult-card-inner">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                </svg>
+                                <h4>Barrier Strength</h4>
+                                <p class="card-stat">Excellent</p>
+                            </div>
+                        </div>
+                        <div class="consult-card consult-card-3">
+                            <div class="consult-card-inner">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                    <line x1="9" y1="9" x2="9.01" y2="9" />
+                                    <line x1="15" y1="9" x2="15.01" y2="9" />
+                                </svg>
+                                <h4>Hydration Level</h4>
+                                <p class="card-stat">92%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== INSTAGRAM / COMMUNITY SECTION ========== -->
+    <section class="community" id="community">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Join the Community</span>
+                <h2 class="section-title">#GlowSkin<span class="text-gold">Global</span></h2>
+                <p class="section-subtitle">Share your glow. Tag us for a chance to be featured.</p>
+            </div>
+            <div class="insta-grid reveal">
+                <div class="insta-item insta-item-1">
+                    <div class="insta-animated" style="--anim-hue: 30;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+                <div class="insta-item insta-item-2">
+                    <div class="insta-animated" style="--anim-hue: 50;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+                <div class="insta-item insta-item-3">
+                    <div class="insta-animated" style="--anim-hue: 120;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+                <div class="insta-item insta-item-4">
+                    <div class="insta-animated" style="--anim-hue: 340;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+                <div class="insta-item insta-item-5">
+                    <div class="insta-animated" style="--anim-hue: 40;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+                <div class="insta-item insta-item-6">
+                    <div class="insta-animated" style="--anim-hue: 280;">
+                        <div class="insta-morph"></div>
+                        <div class="insta-icon-float">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="2" y1="12" x2="22" y2="12" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="insta-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"
+                            stroke-linecap="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>@glowskin</span>
+                    </div>
+                </div>
+            </div>
+            <div class="insta-cta reveal">
+                <a href="https://instagram.com" target="_blank" class="btn btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                    </svg>
+                    Follow Us on Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Real Results</span>
+                <h2 class="section-title">What Our <span class="text-gold">Community</span> Says</h2>
+            </div>
+            <div class="testimonial-slider reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"After just two weeks of using the Vitamin C Serum, my skin has
+                            never looked more radiant. The before-and-after difference is incredible. This is truly
+                            luxury skincare that delivers."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">S</div>
+                            <div>
+                                <h4>Sophia M.</h4>
+                                <span>Verified Buyer • Paris</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The Barrier Repair Moisturizer completely transformed my sensitive
+                            skin. No irritation, just pure hydration and glow. I've recommended it to everyone I know."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">A</div>
+                            <div>
+                                <h4>Amara K.</h4>
+                                <span>Verified Buyer • London</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I've tried countless luxury brands, but Glow Skin is different. The
+                            clinical consultation helped me find the perfect routine, and the results speak for
+                            themselves."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">L</div>
+                            <div>
+                                <h4>Luna T.</h4>
+                                <span>Verified Buyer • Tokyo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The Overnight Renewal Cream is magic in a jar. I wake up every
+                            morning with visibly smoother, plumper skin. Worth every penny for this kind of luxury."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">E</div>
+                            <div>
+                                <h4>Elena R.</h4>
+                                <span>Verified Buyer • Milan</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Finally, an SPF that doesn't leave a white cast and actually makes
+                            my skin glow! The Mineral Shield is a game-changer for my daily routine."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">M</div>
+                            <div>
+                                <h4>Maya J.</h4>
+                                <span>Verified Buyer • New York</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="test-nav-btn test-prev" id="testPrev" aria-label="Previous testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                    </button>
+                    <div class="test-dots" id="testDots"></div>
+                    <button class="test-nav-btn test-next" id="testNext" aria-label="Next testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER & CONTACT ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="newsletter-section reveal">
+                    <span class="section-label">Stay Connected</span>
+                    <h2 class="section-title">Join the<br><span class="text-gold">Glow Circle</span></h2>
+                    <p class="newsletter-text">Be the first to discover new launches, exclusive offers, and expert
+                        skincare tips from our dermatology team.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="newsletter-input-wrap">
+                            <input type="email" placeholder="Enter your email address" required
+                                aria-label="Email address">
+                            <button type="submit" class="btn btn-primary newsletter-btn">
+                                <span>Subscribe</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="mailto:hello@glowskin.com" aria-label="Email" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-section reveal">
+                    <h3 class="contact-form-title">Get in Touch</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="contactSubject" required>
+                                <option value="" disabled selected>Select a Subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="consultation">Consultation Booking</option>
+                                <option value="order">Order Support</option>
+                                <option value="partnership">Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-glow">Glow</span><span class="logo-skin">Skin</span>
+                    </a>
+                    <p class="footer-tagline">Clinically Clean. Naturally Radiant.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#collection">Cleansers</a></li>
+                        <li><a href="#collection">Serums</a></li>
+                        <li><a href="#collection">Moisturizers</a></li>
+                        <li><a href="#collection">Suncare</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#consultation">Consultation</a></li>
+                        <li><a href="#community">Community</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glow Skin. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round">
+                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+            <span id="toastMessage">Added to bag!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
